@@ -15,7 +15,7 @@
 **AI/ML Engineer · GenAI & Agents Builder · BCA Data Science**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akshaymore10-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshaymore10)
-[![Instagram](https://img.shields.io/badge/Instagram-akshay.overfit-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/by.akshhy)
+[![Instagram](https://img.shields.io/badge/Instagram-by.akshhy-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/by.akshhy)
 [![Email](https://img.shields.io/badge/Gmail-akshaybapumore-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshaybapumore@gmail.com)
 [![SnapClass](https://img.shields.io/badge/Live_Project-SnapClass-22c55e?style=for-the-badge&logo=vercel&logoColor=white)](https://snapclass-rose.vercel.app)
 [![IntervuAI](https://img.shields.io/badge/Live_Project-IntervuAI-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white)](https://intervu-ai-six.vercel.app)
